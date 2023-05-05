@@ -1,1 +1,23 @@
 Welcome to the codequiz-built-with-chatgpt wiki!
+
+- プロセス
+  - Use ChatGPT
+  - [開発プロセス](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E9%96%8B%E7%99%BA%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9)
+- 仕様
+  - [主要機能](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E4%B8%BB%E8%A6%81%E6%A9%9F%E8%83%BD)
+  - [画面遷移・画面一覧](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3%E3%83%BB%E7%94%BB%E9%9D%A2%E4%B8%80%E8%A6%A7)
+- プロトタイプ
+  - [ワイヤーフレーム・モック画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%BB%E3%83%A2%E3%83%83%E3%82%AF%E7%94%BB%E9%9D%A2)
+- 環境構築
+  - Rails環境構築
+  - CI/CD(GitHub Actions)
+  - インフラ環境
+- 機能開発
+  - クイズ
+  - カテゴリ・難易度選択
+  - アカウント作成・ログイン・ゲストユーザ
+  - 学習履歴
+  - ランキング
+  - 問題投稿
+- 運用監視
+  - ...
