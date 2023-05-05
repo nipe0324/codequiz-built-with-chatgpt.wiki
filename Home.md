@@ -8,11 +8,11 @@ Welcome to the codequiz-built-with-chatgpt wiki!
   - [画面遷移・画面一覧](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3%E3%83%BB%E7%94%BB%E9%9D%A2%E4%B8%80%E8%A6%A7)
 - プロトタイプ
   - [ワイヤーフレーム・モック画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%BB%E3%83%A2%E3%83%83%E3%82%AF%E7%94%BB%E9%9D%A2)
-- ローカル環境構築
-  - [Railsプロジェクトの作成](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/Rails%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)
 - 設計
   - [ER図・テーブル設計](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/ER%E5%9B%B3%E3%83%BB%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E8%A8%AD%E8%A8%88)
-  - URL設計
+  - [URL設計](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/URL%E8%A8%AD%E8%A8%88)
+- ローカル環境構築
+  - [Railsプロジェクトの作成](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/Rails%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)
 - 機能開発・テスト
   - アカウント作成・ログイン・ログアウト
   - トップ画面
