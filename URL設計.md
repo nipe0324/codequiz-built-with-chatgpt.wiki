@@ -1,0 +1,37 @@
+## URL一覧
+
+- ホーム画面
+    - GET /
+- アカウント作成
+    - GET /register
+    - POST /register
+- ログイン画面
+    - GET /login
+    - POST /login
+- カテゴリー・難易度選択画面
+    - GET /quiz/selection
+    - POST /quiz/selection
+- クイズ画面
+    - GET /quiz/challenge/:id
+    - POST /quiz/challenge/:id
+- 回答結果画面
+    - GET /quiz/challenge/:id/answer
+- クイズ終了画面
+    - GET /quiz/challenge/:id/result
+- ランキング画面
+    - GET /ranking
+- マイページ
+    - GET /mypage
+- 学習履歴画面
+    - GET /mypage/history
+- 問題投稿画面
+   - GET /mypage/quizzes
+   - POST /mypage/quizzes
+   - GET /mypage/quizzes/:id
+   - PATCH /mypage/quizzes/:id 
+
+## 参考: GPT
+
+画面遷移図 to URL一覧
+
+<img width="701" alt="スクリーンショット 2023-05-05 18 38 45" src="https://user-images.githubusercontent.com/2967009/236424999-e673033a-e92a-4255-b409-4b92caca19b9.png">
