@@ -10,7 +10,7 @@ Welcome to the codequiz-built-with-chatgpt wiki!
   - [ワイヤーフレーム・モック画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%BB%E3%83%A2%E3%83%83%E3%82%AF%E7%94%BB%E9%9D%A2)
 - 開発環境構築
   - Rails環境
-- 機能開発
+- 機能開発・テスト
   - クイズ
   - カテゴリ・難易度選択
   - アカウント作成・ログイン・ゲストユーザ
