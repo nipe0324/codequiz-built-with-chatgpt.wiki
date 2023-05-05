@@ -35,3 +35,11 @@
 画面遷移図 to URL一覧
 
 <img width="701" alt="スクリーンショット 2023-05-05 18 38 45" src="https://user-images.githubusercontent.com/2967009/236424999-e673033a-e92a-4255-b409-4b92caca19b9.png">
+
+URLの単語はハイフンとアンダースコアどちらがよいですか？
+
+<img width="662" alt="スクリーンショット 2023-05-05 19 35 46" src="https://user-images.githubusercontent.com/2967009/236436345-75450f17-ecca-4252-b4d4-4df2d47e3f41.png">
+
+HTTPメソッドのpatchとputの違いを教えてください
+
+<img width="654" alt="スクリーンショット 2023-05-05 19 35 52" src="https://user-images.githubusercontent.com/2967009/236436325-c67b06f8-ea91-4f0f-9a9f-da8f3c208a37.png">
