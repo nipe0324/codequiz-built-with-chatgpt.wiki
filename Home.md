@@ -8,10 +8,8 @@ Welcome to the codequiz-built-with-chatgpt wiki!
   - [画面遷移・画面一覧](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3%E3%83%BB%E7%94%BB%E9%9D%A2%E4%B8%80%E8%A6%A7)
 - プロトタイプ
   - [ワイヤーフレーム・モック画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%BB%E3%83%A2%E3%83%83%E3%82%AF%E7%94%BB%E9%9D%A2)
-- 環境構築
-  - Rails環境構築
-  - CI/CD(GitHub Actions)
-  - インフラ環境
+- 開発環境構築
+  - Rails環境
 - 機能開発
   - クイズ
   - カテゴリ・難易度選択
@@ -19,5 +17,7 @@ Welcome to the codequiz-built-with-chatgpt wiki!
   - 学習履歴
   - ランキング
   - 問題投稿
-- 運用監視
-  - ...
+- CI/CD・保守運用
+  - インフラ構築
+  - 監視
+  - セキュリティアップデート
