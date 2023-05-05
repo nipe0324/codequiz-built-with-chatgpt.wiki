@@ -11,7 +11,7 @@ Welcome to the codequiz-built-with-chatgpt wiki!
 - ローカル環境構築
   - [Railsプロジェクトの作成](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/Rails%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)
 - 設計
-  - テーブル設計
+  - [テーブル設計](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/ER%E5%9B%B3%E3%83%BB%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E8%A8%AD%E8%A8%88)
   - URL設計
 - 機能開発・テスト
   - アカウント作成・ログイン・ログアウト
