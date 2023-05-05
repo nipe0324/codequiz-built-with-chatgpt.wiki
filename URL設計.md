@@ -3,11 +3,17 @@
 - ホーム画面
     - GET /
 - アカウント作成
-    - GET /register
-    - POST /register
-- ログイン画面
-    - GET /login
-    - POST /login
+    - GET /sign_up
+    - POST /users
+- ログイン・ログアウト
+    - GET /sign_in
+    - POST /session
+    - DELETE /sign_out
+- パスワードリセット
+    - GET /passwords/new
+    - POST /passwords
+    - GET /users/:id/password/edit
+    - PATCH /users/:id/password/edit
 - カテゴリー・難易度選択画面
     - GET /quiz/selection
     - POST /quiz/selection
