@@ -5,15 +5,15 @@ erDiagram
   users ||--o{ user_answers : has
   users ||--o{ user_challenges : has
   users ||--o{ rankings : has
-  users ||--o{ quizzes : creates
-  categories ||--o{ quizzes : categorized_in
+  users ||--o{ questions : creates
+  categories ||--o{ questions : categorized_in
   categories ||--o{ rankings : categorized_in
   categories ||--o{ user_challenges : categorized_in
-  difficulties ||--o{ quizzes : has
+  difficulties ||--o{ questions : has
   difficulties ||--o{ rankings : has
   difficulties ||--o{ user_challenges : has
-  quizzes ||--o{ quiz_choices : has
-  quiz_choices ||--o{ user_answers : selected
+  questions ||--o{ question_choices : has
+  question_choices ||--o{ user_answers : selected
   user_challenges ||--o{ user_answers : has
 
   users {
@@ -38,7 +38,7 @@ erDiagram
     updated_at timestamp
   }
 
-  quizzes {
+  questions {
     id bigint
     category_id bigint
     difficulty_id bigint
@@ -49,9 +49,9 @@ erDiagram
     updated_at timestamp
   }
 
-  quiz_choices {
+  question_choices {
     id bigint
-    quiz_id bigint
+    question_id bigint
     explanation text
     is_correct boolean
     created_at timestamp
@@ -63,9 +63,9 @@ erDiagram
     user_id bigint
     category_id bigint
     difficulty_id bigint
-    total_quizzes int
-    correct_quizzes int
-    current_quizzes int
+    total_questions int
+    correct_questions int
+    current_questions int
     created_at timestamp
     updated_at timestamp
   }
@@ -74,7 +74,7 @@ erDiagram
     id bigint
     user_id bigint
     user_challenge_id bigint
-    quiz_choice_id bigint
+    question_choice_id bigint
     answered_at timestamp
     created_at timestamp
     updated_at timestamp
