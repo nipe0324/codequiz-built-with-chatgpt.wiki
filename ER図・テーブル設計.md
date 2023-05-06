@@ -8,8 +8,10 @@ erDiagram
   users ||--o{ quizzes : creates
   categories ||--o{ quizzes : categorized_in
   categories ||--o{ rankings : categorized_in
+  categories ||--o{ user_challenges : categorized_in
   difficulties ||--o{ quizzes : has
   difficulties ||--o{ rankings : has
+  difficulties ||--o{ user_challenges : has
   quizzes ||--o{ quiz_choices : has
   quiz_choices ||--o{ user_answers : selected
   user_challenges ||--o{ user_answers : has
@@ -59,6 +61,8 @@ erDiagram
   user_challenges {
     id bigint
     user_id bigint
+    category_id bigint
+    difficulty_id bigint
     total_quizzes int
     correct_quizzes int
     current_quizzes int
