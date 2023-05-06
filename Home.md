@@ -13,8 +13,8 @@ Welcome to the codequiz-built-with-chatgpt wiki!
   - [URL設計](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/URL%E8%A8%AD%E8%A8%88)
 - ローカル環境構築
   - [Railsプロジェクトの作成](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/Rails%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)
-- 機能開発・テスト
-  - アカウント作成・ログイン・ログアウト
+- 機能開発
+  - [認証機能](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BD)
   - トップ画面
   - カテゴリ・難易度選択
   - クイズ
@@ -23,6 +23,9 @@ Welcome to the codequiz-built-with-chatgpt wiki!
   - ランキング
   - 問題投稿
   - タイムアタックモード
+- テスト
+  - 単体
+  - E2E
 - CI/CD・保守運用
   - インフラ構築
   - 監視
