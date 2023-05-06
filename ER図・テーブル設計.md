@@ -61,6 +61,7 @@ erDiagram
     user_id bigint
     total_quizzes int
     correct_quizzes int
+    current_quizzes int
     created_at timestamp
     updated_at timestamp
   }
