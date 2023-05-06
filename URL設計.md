@@ -15,8 +15,8 @@
     - GET /users/:id/password/edit
     - PATCH /users/:id/password/edit
 - カテゴリー・難易度選択画面
-    - GET /quiz/selection
-    - POST /quiz/selection
+    - GET /quiz/challenges
+    - POST /quiz/challenges
 - クイズ画面
     - GET /quiz/challenges/:id/question
     - POST /quiz/challenges/:id/user_answers
