@@ -8,8 +8,8 @@ erDiagram
   users ||--o{ quizzes : creates
   categories ||--o{ quizzes : categorized_in
   categories ||--o{ rankings : categorized_in
-  difficulty_levels ||--o{ quizzes : has
-  difficulty_levels ||--o{ rankings : has
+  difficulties ||--o{ quizzes : has
+  difficulties ||--o{ rankings : has
   quizzes ||--o{ quiz_choices : has
   quiz_choices ||--o{ user_answers : selected
   user_challenges ||--o{ user_answers : has
@@ -27,7 +27,7 @@ erDiagram
     name varchar
   }
 
-  difficulty_levels {
+  difficulties {
     id int
     name varchar
   }
@@ -35,7 +35,7 @@ erDiagram
   quizzes {
     id int
     category_id int
-    difficulty_level_id int
+    difficulty_id int
     question text
     explanation text
     creator_id int
@@ -66,7 +66,7 @@ erDiagram
   rankings {
     id int
     category_id int
-    difficulty_level_id int
+    difficulty_id int
     user_id int
     score int
   }
