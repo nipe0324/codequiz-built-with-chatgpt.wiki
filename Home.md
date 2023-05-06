@@ -15,7 +15,7 @@ Welcome to the codequiz-built-with-chatgpt wiki!
   - [Railsプロジェクトの作成](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/Rails%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)
 - 機能開発
   - [認証機能](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BD)
-  - トップ画面
+  - [トップ画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%83%88%E3%83%83%E3%83%97%E7%94%BB%E9%9D%A2)
   - カテゴリ・難易度選択
   - クイズ
   - マイページ
@@ -26,7 +26,10 @@ Welcome to the codequiz-built-with-chatgpt wiki!
 - テスト
   - 単体
   - E2E
-- CI/CD・保守運用
+- CI/CD
+  - 自動テスト
+  - デプロイ
+- 保守運用
   - インフラ構築
   - 監視
   - セキュリティアップデート
