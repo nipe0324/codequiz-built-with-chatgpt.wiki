@@ -15,17 +15,17 @@
     - GET /users/:id/password/edit
     - PATCH /users/:id/password/edit
 - カテゴリー・難易度選択画面
-    - GET /quiz/selection
-    - POST /quiz/selection
+    - GET /quiz/challenges
+    - POST /quiz/challenges
 - クイズ画面
-    - GET /quiz/challenge/:id
-    - POST /quiz/challenge/:id/answer
+    - GET /quiz/challenges/:id/question
+    - POST /quiz/challenges/:id/user_answers
 - 回答結果画面
-    - GET /quiz/challenge/:id/answer
+    - GET /quiz/challenges/:id/answer
 - クイズ終了画面
-    - GET /quiz/challenge/:id/result
+    - GET /quiz/challenges/:id/result
 - ランキング画面
-    - GET /ranking
+    - GET /rankings
 - マイページ
     - GET /mypage
 - 学習履歴画面
