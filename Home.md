@@ -27,7 +27,7 @@ Welcome to the codequiz-built-with-chatgpt wiki!
   - 単体
   - E2E
 - CI/CD
-  - 自動テスト
+  - [GitHub Actions](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/CI-(GitHub-Actions))
   - デプロイ
 - 保守運用
   - インフラ構築
