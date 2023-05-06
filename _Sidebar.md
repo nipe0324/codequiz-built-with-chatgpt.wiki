@@ -1,0 +1,33 @@
+- プロセス
+  - Use ChatGPT
+  - [開発プロセス](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E9%96%8B%E7%99%BA%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9)
+- 仕様
+  - [主要機能](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E4%B8%BB%E8%A6%81%E6%A9%9F%E8%83%BD)
+  - [画面遷移・画面一覧](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3%E3%83%BB%E7%94%BB%E9%9D%A2%E4%B8%80%E8%A6%A7)
+- プロトタイプ
+  - [ワイヤーフレーム・モック画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%BB%E3%83%A2%E3%83%83%E3%82%AF%E7%94%BB%E9%9D%A2)
+- 設計
+  - [ER図・テーブル設計](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/ER%E5%9B%B3%E3%83%BB%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E8%A8%AD%E8%A8%88)
+  - [URL設計](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/URL%E8%A8%AD%E8%A8%88)
+- ローカル環境構築
+  - [Railsプロジェクトの作成](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/Rails%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)
+- 機能開発
+  - [認証機能](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BD)
+  - [トップ画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%83%88%E3%83%83%E3%83%97%E7%94%BB%E9%9D%A2)
+  - [カテゴリ・難易度選択画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E3%83%BB%E9%9B%A3%E6%98%93%E5%BA%A6%E9%81%B8%E6%8A%9E%E7%94%BB%E9%9D%A2)
+  - クイズ
+  - マイページ
+  - 学習履歴
+  - ランキング
+  - 問題投稿
+  - タイムアタックモード
+- テスト
+  - 単体
+  - E2E
+- CI/CD
+  - [GitHub Actions](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/CI-(GitHub-Actions))
+  - デプロイ
+- 保守運用
+  - インフラ構築
+  - 監視
+  - セキュリティアップデート
