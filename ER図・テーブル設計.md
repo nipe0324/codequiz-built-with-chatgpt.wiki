@@ -42,8 +42,8 @@ erDiagram
     id bigint
     category_id bigint
     difficulty_id bigint
-    question text
-    explanation text
+    content text
+    answer text
     creator_id bigint
     created_at timestamp
     updated_at timestamp
@@ -52,7 +52,7 @@ erDiagram
   question_choices {
     id bigint
     question_id bigint
-    explanation text
+    content text
     is_correct boolean
     created_at timestamp
     updated_at timestamp
