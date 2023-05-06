@@ -32,6 +32,8 @@ erDiagram
   difficulties {
     id bigint
     name varchar(255)
+    created_at timestamp
+    updated_at timestamp
   }
 
   quizzes {
@@ -41,6 +43,8 @@ erDiagram
     question text
     explanation text
     creator_id bigint
+    created_at timestamp
+    updated_at timestamp
   }
 
   quiz_choices {
@@ -48,6 +52,8 @@ erDiagram
     quiz_id bigint
     explanation text
     is_correct boolean
+    created_at timestamp
+    updated_at timestamp
   }
 
   user_challenges {
@@ -55,6 +61,8 @@ erDiagram
     user_id bigint
     total_quizzes int
     correct_quizzes int
+    created_at timestamp
+    updated_at timestamp
   }
 
   user_answers {
@@ -63,6 +71,8 @@ erDiagram
     user_challenge_id bigint
     quiz_choice_id bigint
     answered_at timestamp
+    created_at timestamp
+    updated_at timestamp
   }
 
   rankings {
@@ -71,6 +81,8 @@ erDiagram
     difficulty_id bigint
     user_id bigint
     score int
+    created_at timestamp
+    updated_at timestamp
   }
 ```
 
