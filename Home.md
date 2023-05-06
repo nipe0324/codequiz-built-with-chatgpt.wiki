@@ -16,7 +16,7 @@ Welcome to the codequiz-built-with-chatgpt wiki!
 - 機能開発
   - [認証機能](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E8%AA%8D%E8%A8%BC%E6%A9%9F%E8%83%BD)
   - [トップ画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%83%88%E3%83%83%E3%83%97%E7%94%BB%E9%9D%A2)
-  - カテゴリ・難易度選択
+  - [カテゴリ・難易度選択画面](https://github.com/nipe0324/codequiz-built-with-chatgpt/wiki/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E3%83%BB%E9%9B%A3%E6%98%93%E5%BA%A6%E9%81%B8%E6%8A%9E%E7%94%BB%E9%9D%A2)
   - クイズ
   - マイページ
   - 学習履歴
