@@ -19,7 +19,7 @@
     - POST /quiz/selection
 - クイズ画面
     - GET /quiz/challenge/:id
-    - POST /quiz/challenge/:id
+    - POST /quiz/challenge/:id/answer
 - 回答結果画面
     - GET /quiz/challenge/:id/answer
 - クイズ終了画面
